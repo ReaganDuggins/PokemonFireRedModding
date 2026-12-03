@@ -172,13 +172,13 @@ PalletTown_Movement_PlayerWalkToLabFromHouse::
 PalletTown_EventScript_OakTriggerLeft::
 	lockall
 	setvar VAR_TEMP_1, 0
-	goto PalletTown_EventScript_OakTrigger
+	goto PalletTown_EventScript_RivalBeatUpBeforeLeave
 	end
 
 PalletTown_EventScript_OakTriggerRight::
 	lockall
 	setvar VAR_TEMP_1, 1
-	goto PalletTown_EventScript_OakTrigger
+	goto PalletTown_EventScript_RivalBeatUpBeforeLeave
 	end
 
 PalletTown_EventScript_OakTrigger::
